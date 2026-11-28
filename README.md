@@ -39,24 +39,6 @@ py -m pip install pygame
 py main.py
 ```
 
-Project files:
-
-```
-penalty_shootout/
-├── main.py            # Game class: game loop, states, levels, drawing
-├── objects.py         # Ball, Goalkeeper, Sounds and Leaderboard classes
-├── ui.py              # Button class and text helpers
-├── goalkeeper.png     # Goalkeeper image
-├── ball.png           # Ball image (optional)
-├── goalsound.mp3      # Sounds: goal, whistle (wistle.mp3), catch,
-├── wistle.mp3         #         lose, win and victory
-├── catch.mp3
-├── lose.mp3
-├── win.mp3
-├── victory.mp3
-└── leaderboard.txt    # Created automatically after the first win
-```
-
 # Useful Websites
 
 * [Pygame Documentation](https://www.pygame.org/docs/)
