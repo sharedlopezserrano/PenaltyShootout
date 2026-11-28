@@ -18,7 +18,7 @@ Other keys: **Enter** or **Space** confirm the buttons, and **Esc** closes the g
 
 The purpose of this software is to practice the Python language and a game framework in a real project. I practiced classes and objects (sprites), the game loop, event handling with keyboard and mouse, game states (menu, playing, level complete, game over, victory), collision detection with image masks, sound effects, and reading and writing files for the leaderboard.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](youtube.com/watch?v=WMoExyY993M&feature=youtu.be)
 
 # Development Environment
 
